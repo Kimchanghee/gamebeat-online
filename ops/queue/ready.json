@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:05:04+09:00",
+  "updated": "2026-11-29T17:05:05+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -301,11 +301,15 @@
       "image": "ops/queue/images/rog-azoth-extreme-8000hz-needs-polling-booster-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-11-28T10:26:35.480Z/2026-11-28T10:26:35.480Z",
-      "published": false,
+      "published": true,
       "creatorSessionId": "ClaudeTakeover1920S",
       "slot": "20261128-1920-shop",
       "dryRunPassedAt": "2026-11-28T10:38:51.085Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-28T10-38-51-085Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-28T10-38-51-085Z-dryrun.json",
+      "publishedAt": "2026-11-29T17:05:05+09:00",
+      "liveUrl": "https://gamebeat.online/picks/rog-azoth-extreme-8000hz-needs-polling-booster-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "g502x-wired-11-buttons-13-controls-scroll-check",
