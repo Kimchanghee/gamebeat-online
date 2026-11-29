@@ -306,6 +306,23 @@
       "slot": "20261128-1920-shop",
       "dryRunPassedAt": "2026-11-28T10:38:51.085Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-28T10-38-51-085Z-dryrun.json"
+    },
+    {
+      "slug": "g502x-wired-11-buttons-13-controls-scroll-check",
+      "program": "amazon",
+      "product": "Logitech G502 X Wired Gaming Mouse",
+      "variant": "Black / Wired / Non-RGB / Mouse only",
+      "asin": "B0943HXDVM",
+      "source": "https://www.logitechg.com/en-us/shop/p/g502-x-wired-lightforce",
+      "file": "ops/queue/g502x-wired-11-buttons-13-controls-scroll-check.md",
+      "image": "ops/queue/images/g502x-wired-11-buttons-13-controls-scroll-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-11-29T04:07:05.298Z/2026-11-29T04:07:05.298Z",
+      "published": false,
+      "creatorSessionId": "XBJk5zZdPZFf6ShC",
+      "slot": "20261129-1300-shop",
+      "dryRunPassedAt": "2026-11-29T04:25:54.686Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-29T04-25-54-686Z-dryrun.json"
     }
   ]
 }

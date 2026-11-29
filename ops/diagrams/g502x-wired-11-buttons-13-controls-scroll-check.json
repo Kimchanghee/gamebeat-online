@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "Buttons and controls are not identical",
+      "columns": [
+        {
+          "title": "Wired G502 X",
+          "accent": true,
+          "items": [
+            "11 physical buttons",
+            "13 programmable controls",
+            "USB cable, no decorative RGB"
+          ]
+        },
+        {
+          "title": "Before choosing",
+          "items": [
+            "Wheel includes left / right tilt",
+            "DPI-shift cap reverses or removes",
+            "Not LIGHTSPEED or PLUS"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-11-29 · GameBeat diagram"
+    }
+  ]
+}
