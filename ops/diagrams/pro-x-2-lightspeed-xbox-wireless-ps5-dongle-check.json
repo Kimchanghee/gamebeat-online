@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "Dongle, cable and Bluetooth are different jobs",
+      "columns": [
+        {
+          "title": "Logitech lists",
+          "accent": true,
+          "items": [
+            "Windows PC with USB",
+            "PlayStation 5 and 4",
+            "PS4: USB wireless stereo only"
+          ]
+        },
+        {
+          "title": "Check before buying",
+          "items": [
+            "Xbox: not on the list",
+            "Use the 3.5 mm cable",
+            "Bluetooth is a backup path"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-11-30 · GameBeat diagram"
+    }
+  ]
+}

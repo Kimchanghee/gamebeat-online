@@ -44,3 +44,5 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | rog-azoth-extreme-8000hz-needs-polling-booster-check | pick | queued | ROG Azoth Extreme: Does 8000 Hz Polling Come Built In? | SHOP 2026-11-28 19:20; inspected own diagram; exact native ASIN; not published |
 
 | g502x-wired-11-buttons-13-controls-scroll-check | pick | queued | G502 X Wired: Are 13 Controls the Same as 13 Buttons? | SHOP 2026-11-29 13:00; inspected own diagram; exact native ASIN; not published |
+
+| pro-x-2-lightspeed-xbox-wireless-ps5-dongle-check | pick | queued | PRO X 2 Lightspeed: Can It Connect Wirelessly to Xbox? | SHOP 2026-11-30 19:20; inspected own diagram; exact native ASIN; not published |
