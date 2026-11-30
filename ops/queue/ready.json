@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:05:05+09:00",
+  "updated": "2026-11-30T10:05:00+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -322,11 +322,15 @@
       "image": "ops/queue/images/g502x-wired-11-buttons-13-controls-scroll-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-11-29T04:07:05.298Z/2026-11-29T04:07:05.298Z",
-      "published": false,
+      "published": true,
       "creatorSessionId": "XBJk5zZdPZFf6ShC",
       "slot": "20261129-1300-shop",
       "dryRunPassedAt": "2026-11-29T04:25:54.686Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-29T04-25-54-686Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-29T04-25-54-686Z-dryrun.json",
+      "publishedAt": "2026-11-30T10:05:00+09:00",
+      "liveUrl": "https://gamebeat.online/picks/g502x-wired-11-buttons-13-controls-scroll-check/",
+      "linkPending": false,
+      "programEnabled": true
     }
   ]
 }
