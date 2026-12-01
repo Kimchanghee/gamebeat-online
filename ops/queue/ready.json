@@ -391,6 +391,42 @@
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-01T04:21:07.353Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T04-21-07-353Z-dryrun.json"
+    },
+    {
+      "slug": "hyperx-cloud-stinger-2-wired-35mm-console-dts-check",
+      "program": "amazon",
+      "product": "HyperX Cloud Stinger 2 – Gaming Headset, DTS Headphone:X Spatial Audio, Lightweight Over-Ear Headset with mic, Swivel-to-Mute Function, 50mm Drivers, PC Compatible, Black",
+      "variant": "Black / Wired 3.5mm CTIA + PC Splitter Cable",
+      "asin": "B0B8PGDMWK",
+      "source": "https://hyperx.com/products/hyperx-cloud-stinger-2-wired-gaming-headset",
+      "file": "ops/queue/hyperx-cloud-stinger-2-wired-35mm-console-dts-check.md",
+      "image": "ops/queue/images/hyperx-cloud-stinger-2-wired-35mm-console-dts-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-01T10:25:18.403Z/2026-12-01T10:25:18.403Z",
+      "published": false,
+      "slot": "20261201-1920-shop",
+      "owner": "gemini",
+      "productTier": "buy-now",
+      "dryRunPassedAt": "2026-12-01T10:33:53.964Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-33-53-964Z-dryrun.json"
+    },
+    {
+      "slug": "elgato-stream-deck-mk2-15-keys-usb-cable-stand-check",
+      "program": "amazon",
+      "product": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys",
+      "variant": "Black / 15 Customizable LCD Keys / Detachable USB-C",
+      "asin": "B09738CV2G",
+      "source": "https://www.elgato.com/us/en/p/stream-deck",
+      "file": "ops/queue/elgato-stream-deck-mk2-15-keys-usb-cable-stand-check.md",
+      "image": "ops/queue/images/elgato-stream-deck-mk2-15-keys-usb-cable-stand-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-01T10:25:27.187Z/2026-12-01T10:25:27.187Z",
+      "published": false,
+      "slot": "20261201-1920-shop",
+      "owner": "gemini",
+      "productTier": "core",
+      "dryRunPassedAt": "2026-12-01T10:32:25.662Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-25-662Z-dryrun.json"
     }
   ]
 }

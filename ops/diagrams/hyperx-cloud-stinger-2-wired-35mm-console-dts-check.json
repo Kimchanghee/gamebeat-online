@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "3.5mm everywhere, DTS Spatial on PC",
+      "columns": [
+        {
+          "title": "Built-in hardware",
+          "accent": true,
+          "items": [
+            "Wired 3.5mm plug + 15cm PC splitter",
+            "50mm drivers & 275g rotating cups",
+            "Swivel-to-mute mic & earcup volume"
+          ]
+        },
+        {
+          "title": "Limits to check",
+          "items": [
+            "DTS Headphone:X runs on PC only",
+            "Fixed 2m cable and fixed boom mic",
+            "All-plastic frame, no USB dongle"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-01 · GameBeat diagram"
+    }
+  ]
+}

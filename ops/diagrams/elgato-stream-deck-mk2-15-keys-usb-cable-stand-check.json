@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "15 LCD keys, detachable USB-C, fixed stand",
+      "columns": [
+        {
+          "title": "MK.2 upgrades",
+          "accent": true,
+          "items": [
+            "15 visual LCD keys + nested folders",
+            "Detachable USB-C cable (USB 2.0)",
+            "Swappable faceplate & weighted stand"
+          ]
+        },
+        {
+          "title": "Limits to check",
+          "items": [
+            "Fixed stand tilt (no angle steps)",
+            "Requires desktop app (Win / macOS)",
+            "No physical rotary volume dials"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-01 · GameBeat diagram"
+    }
+  ]
+}

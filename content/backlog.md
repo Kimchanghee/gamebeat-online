@@ -50,3 +50,7 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | logitech-g203-lightsync-onboard-memory-dpi-check | pick | queued | Logitech G203 LIGHTSYNC: Do Settings Stay Without G HUB? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B07YN82X3B; buy-now; dry-run passed |
 
 | steelseries-apex-3-tkl-membrane-switches-ip32-check | pick | queued | SteelSeries Apex 3 TKL: Mechanical Switches or Membrane? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B09FTNMT84; buy-now; dry-run passed |
+
+| hyperx-cloud-stinger-2-wired-35mm-console-dts-check | pick | queued | HyperX Cloud Stinger 2: Does DTS Spatial Work on Console? | SHOP 2026-12-01 19:20 (owner gemini); inspected own diagram; exact native ASIN B0B8PGDMWK; buy-now; dry-run passed |
+
+| elgato-stream-deck-mk2-15-keys-usb-cable-stand-check | pick | queued | Elgato Stream Deck MK.2: Detachable USB-C and 15 Keys? | SHOP 2026-12-01 19:20 (owner gemini); inspected own diagram; exact native ASIN B09738CV2G; core; dry-run passed |
