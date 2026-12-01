@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "What stays on the G203 without G HUB",
+      "columns": [
+        {
+          "title": "Saved on the mouse",
+          "accent": true,
+          "items": [
+            "1 onboard memory profile",
+            "Up to 5 DPI steps (200-8,000)",
+            "1,000 Hz wired USB-A report rate"
+          ]
+        },
+        {
+          "title": "Check before buying",
+          "items": [
+            "Fixed 2.1 m rubber cable",
+            "Compact 116.6 mm / 85 g shell",
+            "Screen RGB needs G HUB running"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-01 · GameBeat diagram"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "Quiet membrane TKL, not mechanical",
+      "columns": [
+        {
+          "title": "What you get",
+          "accent": true,
+          "items": [
+            "Whisper-quiet membrane switches",
+            "IP32 spill and dust protection",
+            "Clickable volume roller + media key"
+          ]
+        },
+        {
+          "title": "Limits to check",
+          "items": [
+            "8-zone RGB (not per-key)",
+            "No numpad, fixed wired cable",
+            "24-key rollover, no hot-swap"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-01 · GameBeat diagram"
+    }
+  ]
+}

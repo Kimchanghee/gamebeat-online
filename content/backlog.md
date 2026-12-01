@@ -46,3 +46,7 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | g502x-wired-11-buttons-13-controls-scroll-check | pick | queued | G502 X Wired: Are 13 Controls the Same as 13 Buttons? | SHOP 2026-11-29 13:00; inspected own diagram; exact native ASIN; not published |
 
 | pro-x-2-lightspeed-xbox-wireless-ps5-dongle-check | pick | queued | PRO X 2 Lightspeed: Can It Connect Wirelessly to Xbox? | SHOP 2026-11-30 19:20; inspected own diagram; exact native ASIN; not published |
+
+| logitech-g203-lightsync-onboard-memory-dpi-check | pick | queued | Logitech G203 LIGHTSYNC: Do Settings Stay Without G HUB? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B07YN82X3B; buy-now; dry-run passed |
+
+| steelseries-apex-3-tkl-membrane-switches-ip32-check | pick | queued | SteelSeries Apex 3 TKL: Mechanical Switches or Membrane? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B09FTNMT84; buy-now; dry-run passed |

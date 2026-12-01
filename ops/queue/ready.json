@@ -351,6 +351,42 @@
       "liveUrl": "https://gamebeat.online/picks/pro-x-2-lightspeed-xbox-wireless-ps5-dongle-check/",
       "linkPending": false,
       "programEnabled": true
+    },
+    {
+      "slug": "logitech-g203-lightsync-onboard-memory-dpi-check",
+      "program": "amazon",
+      "product": "Logitech G203 Wired Gaming Mouse for Laptop & Computer, 8,000 DPI - Black",
+      "variant": "Black / Wired USB / 8,000 DPI",
+      "asin": "B07YN82X3B",
+      "source": "https://www.logitechg.com/en-us/products/gaming-mice/g203-lightsync-rgb-gaming-mouse.910-005790.html",
+      "file": "ops/queue/logitech-g203-lightsync-onboard-memory-dpi-check.md",
+      "image": "ops/queue/images/logitech-g203-lightsync-onboard-memory-dpi-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-01T04:09:40.767Z/2026-12-01T04:09:40.767Z",
+      "published": false,
+      "slot": "20261201-1300-shop",
+      "owner": "gemini",
+      "productTier": "buy-now",
+      "dryRunPassedAt": "2026-12-01T04:17:58.910Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T04-17-58-910Z-dryrun.json"
+    },
+    {
+      "slug": "steelseries-apex-3-tkl-membrane-switches-ip32-check",
+      "program": "amazon",
+      "product": "SteelSeries Apex 3 TKL RGB Gaming Keyboard – Black",
+      "variant": "Black / Tenkeyless (TKL) / Whisper-Quiet Switches",
+      "asin": "B09FTNMT84",
+      "source": "https://steelseries.com/gaming-keyboards/apex-3-tkl",
+      "file": "ops/queue/steelseries-apex-3-tkl-membrane-switches-ip32-check.md",
+      "image": "ops/queue/images/steelseries-apex-3-tkl-membrane-switches-ip32-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-01T04:09:52.797Z/2026-12-01T04:09:52.797Z",
+      "published": false,
+      "slot": "20261201-1300-shop",
+      "owner": "gemini",
+      "productTier": "buy-now",
+      "dryRunPassedAt": "2026-12-01T04:21:07.353Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T04-21-07-353Z-dryrun.json"
     }
   ]
 }
