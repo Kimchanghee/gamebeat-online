@@ -431,6 +431,42 @@
       "productTier": "core",
       "dryRunPassedAt": "2026-12-01T10:32:25.662Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-25-662Z-dryrun.json"
+    },
+    {
+      "slug": "logitech-g502-hero-wired-weights-onboard-memory-check",
+      "program": "amazon",
+      "product": "Logitech G502 HERO Wired Gaming Mouse, HERO 25K Sensor for PC/Mac",
+      "variant": "Black / Wired USB / HERO 25K Sensor / Five 3.6g Tunable Weights",
+      "asin": "B07GBZ4Q68",
+      "source": "https://www.logitechg.com/en-us/products/gaming-mice/g502-hero-gaming-mouse.910-005469.html",
+      "file": "ops/queue/logitech-g502-hero-wired-weights-onboard-memory-check.md",
+      "image": "ops/queue/images/logitech-g502-hero-wired-weights-onboard-memory-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-02T04:24:30.635Z/2026-12-02T04:24:30.635Z",
+      "published": false,
+      "slot": "20261202-1300-shop",
+      "owner": "gemini",
+      "productTier": "buy-now",
+      "dryRunPassedAt": "2026-12-02T04:30:48.711Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-30-48-711Z-dryrun.json"
+    },
+    {
+      "slug": "hyperx-solocast-usb-mic-gain-dial-boom-arm-check",
+      "program": "amazon",
+      "product": "HyperX SoloCast – USB Condenser Gaming Microphone, for PC, PS4, PS5 and Mac, Tap-to-Mute Sensor, Cardioid Polar Pattern, great for Streaming, Podcasts, Twitch, YouTube, Discord,Black",
+      "variant": "Black / Wired USB-C to USB-A / Cardioid / Tap-to-Mute",
+      "asin": "B08KFL3SFV",
+      "source": "https://hyperx.com/products/hyperx-solocast-usb-microphone",
+      "file": "ops/queue/hyperx-solocast-usb-mic-gain-dial-boom-arm-check.md",
+      "image": "ops/queue/images/hyperx-solocast-usb-mic-gain-dial-boom-arm-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-02T04:24:39.782Z/2026-12-02T04:24:39.782Z",
+      "published": false,
+      "slot": "20261202-1300-shop",
+      "owner": "gemini",
+      "productTier": "buy-now",
+      "dryRunPassedAt": "2026-12-02T04:33:05.028Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-33-05-028Z-dryrun.json"
     }
   ]
 }

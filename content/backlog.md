@@ -54,3 +54,7 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | hyperx-cloud-stinger-2-wired-35mm-console-dts-check | pick | queued | HyperX Cloud Stinger 2: Does DTS Spatial Work on Console? | SHOP 2026-12-01 19:20 (owner gemini); inspected own diagram; exact native ASIN B0B8PGDMWK; buy-now; dry-run passed |
 
 | elgato-stream-deck-mk2-15-keys-usb-cable-stand-check | pick | queued | Elgato Stream Deck MK.2: Detachable USB-C and 15 Keys? | SHOP 2026-12-01 19:20 (owner gemini); inspected own diagram; exact native ASIN B09738CV2G; core; dry-run passed |
+
+| logitech-g502-hero-wired-weights-onboard-memory-check | pick | queued | Logitech G502 HERO: Do Tunable Weights and Profiles Stay? | SHOP 2026-12-02 13:00 (owner gemini); inspected own diagram; exact native ASIN B07GBZ4Q68; buy-now; dry-run passed |
+
+| hyperx-solocast-usb-mic-gain-dial-boom-arm-check | pick | queued | HyperX SoloCast USB Mic: Gain Dial, Console & Boom Mount? | SHOP 2026-12-02 13:00 (owner gemini); inspected own diagram; exact native ASIN B08KFL3SFV; buy-now; dry-run passed |

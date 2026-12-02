@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "Tap-to-mute USB-C mic, no onboard gain dial",
+      "columns": [
+        {
+          "title": "Built-in features",
+          "accent": true,
+          "items": [
+            "Cardioid USB-C mic, 24-bit/96kHz",
+            "Top tap-to-mute sensor with LED",
+            "3/8\" & 5/8\" boom arm threads built in"
+          ]
+        },
+        {
+          "title": "Limits to check",
+          "items": [
+            "No physical gain knob or headphone jack",
+            "Rigid desk stand picks up table bumps",
+            "Cardioid only; no multi-pattern dial"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-02 · GameBeat diagram"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "Five 3.6g weights & 11 buttons, heavier frame",
+      "columns": [
+        {
+          "title": "Included hardware",
+          "accent": true,
+          "items": [
+            "HERO 25K sensor, up to 25,600 DPI",
+            "11 buttons + dual-mode scroll wheel",
+            "Five 3.6g weights & onboard profiles"
+          ]
+        },
+        {
+          "title": "Limits to check",
+          "items": [
+            "Wired USB cable, no wireless mode",
+            "Right-handed thumb rest shape only",
+            "Heavier shell than ultralight mice"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-02 · GameBeat diagram"
+    }
+  ]
+}
