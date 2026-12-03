@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "900 x 400 mm cloth pad needs desk room",
+      "columns": [
+        {
+          "title": "Listed by Logitech",
+          "accent": true,
+          "items": [
+            "900 x 400 x 3 mm cloth surface",
+            "Rubber base, low profile",
+            "Pad and documentation only"
+          ]
+        },
+        {
+          "title": "Measure first",
+          "items": [
+            "Desk width of about 90 cm free",
+            "Keyboard fits on the pad",
+            "Monitor stand feet clear of pad"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-03 \u00b7 GameBeat diagram"
+    }
+  ]
+}

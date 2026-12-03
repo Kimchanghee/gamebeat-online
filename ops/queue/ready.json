@@ -475,6 +475,22 @@
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-02T04:33:05.028Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-33-05-028Z-dryrun.json"
+    },
+    {
+      "slug": "logitech-g840-xl-cloth-mouse-pad-900x400-desk-fit-check",
+      "program": "amazon",
+      "product": "Logitech G840 XL Cloth Gaming Mouse Pad, Stable Rubber Base, Black",
+      "variant": "Black / 900 x 400 x 3 mm / Cloth surface with rubber base",
+      "asin": "B0BHMN52LY",
+      "source": "https://support.logi.com/hc/en-us/articles/360023463393-G840-XL-Gaming-Mouse-Pad-Technical-Specifications",
+      "file": "ops/queue/logitech-g840-xl-cloth-mouse-pad-900x400-desk-fit-check.md",
+      "image": "ops/queue/images/logitech-g840-xl-cloth-mouse-pad-900x400-desk-fit-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-03T04:22:00.000Z/2026-12-03T04:25:00.000Z",
+      "published": false,
+      "slot": "20261203-1300-shop",
+      "owner": "claude",
+      "productTier": "buy-now"
     }
   ]
 }

@@ -58,3 +58,5 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | logitech-g502-hero-wired-weights-onboard-memory-check | pick | queued | Logitech G502 HERO: Do Tunable Weights and Profiles Stay? | SHOP 2026-12-02 13:00 (owner gemini); inspected own diagram; exact native ASIN B07GBZ4Q68; buy-now; dry-run passed |
 
 | hyperx-solocast-usb-mic-gain-dial-boom-arm-check | pick | queued | HyperX SoloCast USB Mic: Gain Dial, Console & Boom Mount? | SHOP 2026-12-02 13:00 (owner gemini); inspected own diagram; exact native ASIN B08KFL3SFV; buy-now; dry-run passed |
+
+| logitech-g840-xl-cloth-mouse-pad-900x400-desk-fit-check | pick | queued | Logitech G840 XL: Will the 900x400mm Pad Fit Your Desk? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); own diagram; exact native ASIN B0BHMN52LY; buy-now; dry-run pending |
