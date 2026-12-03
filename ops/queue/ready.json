@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:05:03+09:00",
+  "updated": "2026-12-03T10:05:03+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -429,12 +429,16 @@
       "image": "ops/queue/images/elgato-stream-deck-mk2-15-keys-usb-cable-stand-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-01T10:25:27.187Z/2026-12-01T10:25:27.187Z",
-      "published": false,
+      "published": true,
       "slot": "20261201-1920-shop",
       "owner": "gemini",
       "productTier": "core",
       "dryRunPassedAt": "2026-12-01T10:32:25.662Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-25-662Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-25-662Z-dryrun.json",
+      "publishedAt": "2026-12-03T10:05:03+09:00",
+      "liveUrl": "https://gamebeat.online/picks/elgato-stream-deck-mk2-15-keys-usb-cable-stand-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "logitech-g502-hero-wired-weights-onboard-memory-check",
