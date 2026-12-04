@@ -518,6 +518,24 @@
       "dryRunPassedAt": "2026-12-04T15:55:10.118Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-04T15-55-19-473Z-dryrun.json",
       "finishedBy": "20261204-1300-shop-makeup"
+    },
+    {
+      "slug": "steelseries-qck-large-450x400-desk-space-check",
+      "program": "amazon",
+      "product": "SteelSeries QcK Large Gaming Mousepad",
+      "variant": "Black / Classic / Large 450 x 400 x 2 mm",
+      "asin": "B000UVRU6G",
+      "source": "https://steelseries.com/gaming-mousepads/qck",
+      "file": "ops/queue/steelseries-qck-large-450x400-desk-space-check.md",
+      "image": "ops/queue/images/steelseries-qck-large-450x400-desk-space-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-05T01:15:30+09:00/2026-12-05T01:25:00+09:00",
+      "published": false,
+      "slot": "20261204-1920-shop-makeup",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261204-1920",
+      "productTier": "core",
+      "tierNote": "fewer than three buy-now conditions evidenced from the KR view"
     }
   ]
 }
