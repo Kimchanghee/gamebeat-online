@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "One 3.5 mm plug, no USB or wireless",
+      "columns": [
+        {
+          "title": "Listed by Logitech",
+          "accent": true,
+          "items": [
+            "3.5 mm audio jack",
+            "PC splitter in the box",
+            "40 mm drivers, flip-up mic"
+          ]
+        },
+        {
+          "title": "Check first",
+          "items": [
+            "Your device has a 3.5 mm jack",
+            "PC: two ports need the splitter",
+            "Need USB or wireless? Skip"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-04 · GameBeat diagram"
+    }
+  ]
+}

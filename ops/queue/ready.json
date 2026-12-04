@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:05:02+09:00",
+  "updated": "2026-12-04T10:47:40.037Z",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -497,6 +497,27 @@
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-03T04:30:55.306Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-03T04-30-55-306Z-dryrun.json"
+    },
+    {
+      "slug": "logitech-g335-wired-headset-3-5mm-splitter-pc-console-check",
+      "program": "amazon",
+      "product": "Logitech G335 Wired Gaming Headset (with Flip to Mute Microphone) - Black",
+      "variant": "Black / Wired 3.5 mm / Part 981-000977",
+      "asin": "B08KKBSDTY",
+      "source": "https://www.logitechg.com/en-us/products/gaming-audio/g335-gaming-headset.html",
+      "file": "ops/queue/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check.md",
+      "image": "ops/queue/images/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-04T19:28:00+09:00/2026-12-04T19:28:00+09:00",
+      "published": false,
+      "slot": "20261204-1920-shop",
+      "owner": "chatgpt",
+      "creatorSessionId": "2026-12-04_94I4im5zqXSXKu2I",
+      "productTier": "core",
+      "tierNote": "Prior claimed buy-now had only two evidenced conditions; no invented third.",
+      "dryRunPassedAt": "2026-12-04T15:55:10.118Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-04T15-55-19-473Z-dryrun.json",
+      "finishedBy": "20261204-1300-shop-makeup"
     }
   ]
 }
