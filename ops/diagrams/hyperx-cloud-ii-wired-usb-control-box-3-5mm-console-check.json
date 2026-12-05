@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "3.5mm headset, USB box adds PC controls",
+      "columns": [
+        {
+          "title": "Listed by HyperX",
+          "accent": true,
+          "items": [
+            "3.5mm headset connection",
+            "USB audio control box in box",
+            "53 mm drivers, detachable mic"
+          ]
+        },
+        {
+          "title": "Check first",
+          "items": [
+            "Size Wired, Style Cloud II",
+            "Virtual 7.1 is stereo output",
+            "Want wireless? Skip"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-05 · GameBeat diagram"
+    }
+  ]
+}
