@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEBEAT / BUYING CHECK",
+      "title": "Tactile, 6-key rollover, no number pad",
+      "columns": [
+        {
+          "title": "Listed by Logitech",
+          "accent": true,
+          "items": [
+            "Tactile mechanical switches",
+            "6-key rollover, PBT keycaps",
+            "1.8 m USB cable, white LEDs"
+          ]
+        },
+        {
+          "title": "Check first",
+          "items": [
+            "Desk room for 355 x 127 mm",
+            "No number pad, no wireless",
+            "Want clicky or RGB? Skip"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-05 · GameBeat diagram"
+    }
+  ]
+}

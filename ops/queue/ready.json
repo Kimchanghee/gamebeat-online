@@ -542,6 +542,24 @@
       "tierNote": "fewer than three buy-now conditions evidenced from the KR view",
       "dryRunPassedAt": "2026-12-04T16:39:50Z",
       "dryRunReceipt": "verify log 20261204T163936Z (gameDryRun, eligible=4)"
+    },
+    {
+      "slug": "logitech-g413-tkl-se-tactile-switches-6-key-rollover-check",
+      "program": "amazon",
+      "product": "Logitech G413 TKL SE Mechanical Gaming Keyboard",
+      "variant": "Black Aluminum / TKL / Keyboard only / 920-010442",
+      "asin": "B08Z7J4KV3",
+      "source": "https://www.logitechg.com/en-us/shop/p/g413-tkl-se-gaming-keyboard.920-010442",
+      "file": "ops/queue/logitech-g413-tkl-se-tactile-switches-6-key-rollover-check.md",
+      "image": "ops/queue/images/logitech-g413-tkl-se-tactile-switches-6-key-rollover-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-05T13:08:00+09:00/2026-12-05T13:12:00+09:00",
+      "published": false,
+      "slot": "20261205-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "2026-12-05_TFbwzFJDhiyHVa9X",
+      "productTier": "buy-now",
+      "tierNote": "keyboard accessory in buy-now price band, high review volume, Amazon's Choice seen on page"
     }
   ]
 }
