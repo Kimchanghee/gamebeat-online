@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:05:00+09:00",
+  "updated": "2026-12-06T10:05:05+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -517,7 +517,7 @@
       "image": "ops/queue/images/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-04T19:28:00+09:00/2026-12-04T19:28:00+09:00",
-      "published": false,
+      "published": true,
       "slot": "20261204-1920-shop",
       "owner": "chatgpt",
       "creatorSessionId": "2026-12-04_94I4im5zqXSXKu2I",
@@ -525,7 +525,11 @@
       "tierNote": "Prior claimed buy-now had only two evidenced conditions; no invented third.",
       "dryRunPassedAt": "2026-12-04T15:55:10.118Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-04T15-55-19-473Z-dryrun.json",
-      "finishedBy": "20261204-1300-shop-makeup"
+      "finishedBy": "20261204-1300-shop-makeup",
+      "publishedAt": "2026-12-06T10:05:05+09:00",
+      "liveUrl": "https://gamebeat.online/picks/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "steelseries-qck-large-450x400-desk-space-check",
