@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:05:04+09:00",
+  "updated": "2026-12-07T17:05:00+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -590,12 +590,16 @@
       "image": "ops/queue/images/hyperx-cloud-ii-wired-usb-control-box-3-5mm-console-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-05T19:36:00+09:00/2026-12-05T19:41:00+09:00",
-      "published": false,
+      "published": true,
       "slot": "20261205-1920-shop",
       "owner": "claude",
       "creatorSessionId": "2026-12-05_nAZs2v9OU7tEVPnC",
       "productTier": "core",
-      "tierNote": "Prime/Best Sellers/review-volume not confirmed on page"
+      "tierNote": "Prime/Best Sellers/review-volume not confirmed on page",
+      "publishedAt": "2026-12-07T17:05:00+09:00",
+      "liveUrl": "https://gamebeat.online/picks/hyperx-cloud-ii-wired-usb-control-box-3-5mm-console-check/",
+      "linkPending": false,
+      "programEnabled": true
     }
   ]
 }
