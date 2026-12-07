@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "Retro 87 Xbox: made for PC use",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Windows 10 (1903) and up",
+      "Android 9.0 and up",
+      "Xbox button opens Game Bar"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Console not listed",
+      "No number pad",
+      "1100g keyboard weight"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-07 · GameBeat diagram"
+  }
+ ]
+}

@@ -62,3 +62,5 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | logitech-g840-xl-cloth-mouse-pad-900x400-desk-fit-check | pick | queued | Logitech G840 XL: Will the 900x400mm Pad Fit Your Desk? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); own diagram; exact native ASIN B0BHMN52LY; buy-now; dry-run passed |
 
 | logitech-g413-tkl-se-tactile-switches-6-key-rollover-check | pick | queued | Logitech G413 TKL SE: Tactile Switches and 6-Key Rollover? | SHOP 2026-12-05 13:00 (owner claude); own diagram; exact native ASIN B08Z7J4KV3; buy-now |
+| 8bitdo-retro-keyboard-n-edition-87-keys-three-modes-check | pick | queued | 8BitDo Retro Mechanical Keyboard: Layout and OS Checks | SHOP 2026-12-07 19:20 (owner claude); own diagram; exact native ASIN B0CCP8KYGG; considered |
+| 8bitdo-retro-87-xbox-edition-keyboard-pc-not-console-check | pick | queued | 8BitDo Retro 87 Xbox Edition: Is It for PC or Console? | SHOP 2026-12-07 19:20 (owner claude); own diagram; exact native ASIN B0DMTLLSBN; considered |

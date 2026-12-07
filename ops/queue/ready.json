@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:05:00+09:00",
+  "updated": "2026-12-07T19:31:22+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -600,6 +600,46 @@
       "liveUrl": "https://gamebeat.online/picks/hyperx-cloud-ii-wired-usb-control-box-3-5mm-console-check/",
       "linkPending": false,
       "programEnabled": true
+    },
+    {
+      "slug": "8bitdo-retro-keyboard-n-edition-87-keys-three-modes-check",
+      "program": "amazon",
+      "product": "8Bitdo Retro Mechanical Keyboard - N Edition",
+      "variant": "Color N Edition / 87 keys / Bluetooth, 2.4G, USB",
+      "asin": "B0CCP8KYGG",
+      "source": "https://www.8bitdo.com/retro-mechanical-keyboard/",
+      "file": "ops/queue/8bitdo-retro-keyboard-n-edition-87-keys-three-modes-check.md",
+      "image": "ops/queue/images/8bitdo-retro-keyboard-n-edition-87-keys-three-modes-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-07T19:26:00+09:00/2026-12-07T19:28:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261207-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261207-1920",
+      "productTier": "considered",
+      "tierNote": "mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-retro-87-xbox-edition-keyboard-pc-not-console-check",
+      "program": "amazon",
+      "product": "8Bitdo Retro 87 Mechanical Keyboard for Windows and Android, Xbox Edition",
+      "variant": "Xbox Edition / 87 keys / Bluetooth, 2.4G, USB",
+      "asin": "B0DMTLLSBN",
+      "source": "https://www.8bitdo.com/retro-87-mechanical-keyboard-xbox/",
+      "file": "ops/queue/8bitdo-retro-87-xbox-edition-keyboard-pc-not-console-check.md",
+      "image": "ops/queue/images/8bitdo-retro-87-xbox-edition-keyboard-pc-not-console-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-07T19:26:00+09:00/2026-12-07T19:28:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261207-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261207-1920",
+      "productTier": "considered",
+      "tierNote": "mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page"
     }
   ]
 }
