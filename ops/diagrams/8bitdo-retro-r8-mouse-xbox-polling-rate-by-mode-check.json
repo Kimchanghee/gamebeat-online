@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "Retro R8: rate depends on mode",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Wired: 250 to 8000Hz",
+      "2.4G: 250 to 4000Hz",
+      "Bluetooth: 125Hz only"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Which mode you will use",
+      "Claw or fingertip grip",
+      "Desk room for the dock"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-08 · GameBeat diagram"
+  }
+ ]
+}

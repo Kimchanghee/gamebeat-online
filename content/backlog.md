@@ -66,3 +66,4 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | 8bitdo-retro-87-xbox-edition-keyboard-pc-not-console-check | pick | queued | 8BitDo Retro 87 Xbox Edition: Is It for PC or Console? | SHOP 2026-12-07 19:20 (owner claude); own diagram; exact native ASIN B0DMTLLSBN; considered |
 | 8bitdo-retro-18-numpad-calculator-mode-windows-android-check | pick | queued | 8BitDo Retro 18 Numpad: What Should You Check First? | SHOP 2026-12-08 13:00 (owner claude); own diagram; exact native ASIN B0D4QC8R4P; core |
 | 8bitdo-retro-108-full-size-keyboard-desk-width-check | pick | queued | 8BitDo Retro 108 Keyboard: Will It Fit on Your Desk? | SHOP 2026-12-08 13:00 (owner claude); own diagram; exact native ASIN B0DKXH5WCD; core |
+| 8bitdo-retro-r8-mouse-xbox-polling-rate-by-mode-check | pick | queued | 8BitDo Retro R8 Xbox Mouse: Which Mode Gets Which Rate? | SHOP 2026-12-08 19:20 (owner claude); own diagram; exact native ASIN B0DMVLD2HC; core |

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:05:02+09:00",
+  "updated": "2026-12-08T19:47:00+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -684,6 +684,26 @@
       "creatorSessionId": "claude-cli:20261208-1300",
       "productTier": "core",
       "tierNote": "full-size mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-retro-r8-mouse-xbox-polling-rate-by-mode-check",
+      "program": "amazon",
+      "product": "8BitDo Retro R8 Mouse - Xbox Edition",
+      "variant": "Xbox Edition, green / Bluetooth, 2.4G, wired USB",
+      "asin": "B0DMVLD2HC",
+      "source": "https://www.8bitdo.com/retro-r8-mouse-xbox/",
+      "file": "ops/queue/8bitdo-retro-r8-mouse-xbox-polling-rate-by-mode-check.md",
+      "image": "ops/queue/images/8bitdo-retro-r8-mouse-xbox-polling-rate-by-mode-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-08T19:43:00+09:00/2026-12-08T19:48:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261208-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261208-1920",
+      "productTier": "core",
+      "tierNote": "mouse; Prime/Best Sellers/review volume not confirmed on page"
     }
   ]
 }
