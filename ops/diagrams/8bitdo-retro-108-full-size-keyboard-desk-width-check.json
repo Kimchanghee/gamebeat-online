@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "Retro 108: measure before ordering",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "458.7 x 169.7 x 47.8mm",
+      "1350g keyboard weight",
+      "Windows and Android"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Room for the mouse",
+      "Space for Super Buttons",
+      "macOS is not listed"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-08 · GameBeat diagram"
+  }
+ ]
+}

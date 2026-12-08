@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:05:03+09:00",
+  "updated": "2026-12-08T13:17:21+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -642,6 +642,46 @@
       "creatorSessionId": "claude-cli:20261207-1920",
       "productTier": "considered",
       "tierNote": "mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-retro-18-numpad-calculator-mode-windows-android-check",
+      "program": "amazon",
+      "product": "8BitDo Retro 18 Mechanical Numpad - N Edition",
+      "variant": "N Edition / Bluetooth, 2.4G, wired USB",
+      "asin": "B0D4QC8R4P",
+      "source": "https://www.8bitdo.com/retro-18-mechanical-numpad/",
+      "file": "ops/queue/8bitdo-retro-18-numpad-calculator-mode-windows-android-check.md",
+      "image": "ops/queue/images/8bitdo-retro-18-numpad-calculator-mode-windows-android-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-08T13:07:00+09:00/2026-12-08T13:09:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261208-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261208-1300",
+      "productTier": "core",
+      "tierNote": "numpad; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-retro-108-full-size-keyboard-desk-width-check",
+      "program": "amazon",
+      "product": "8BitDo Retro 108 Mechanical Wireless Keyboard - N Edition",
+      "variant": "N Edition / Bluetooth, 2.4G, wired USB",
+      "asin": "B0DKXH5WCD",
+      "source": "https://www.8bitdo.com/retro-108-mechanical-keyboard/",
+      "file": "ops/queue/8bitdo-retro-108-full-size-keyboard-desk-width-check.md",
+      "image": "ops/queue/images/8bitdo-retro-108-full-size-keyboard-desk-width-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-08T13:07:00+09:00/2026-12-08T13:09:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261208-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261208-1300",
+      "productTier": "core",
+      "tierNote": "full-size mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page"
     }
   ]
 }

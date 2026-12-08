@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "Retro 18: numpad and calculator",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Windows 10 (1903) and above",
+      "Android 9.0 and above",
+      "Bluetooth, 2.4G, USB"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "macOS is not listed",
+      "Free port for the adapter",
+      "Room beside your keyboard"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-08 · GameBeat diagram"
+  }
+ ]
+}
