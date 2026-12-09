@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "Clear Blue: a different switch",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Cloud Gray linear switch",
+      "87 keys, hot-swap board",
+      "2.4G, Bluetooth, wired"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Linear or clicky taste",
+      "Desk room for the buttons",
+      "Windows or Android only"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-09 · GameBeat diagram"
+  }
+ ]
+}
