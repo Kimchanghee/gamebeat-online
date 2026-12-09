@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:16:59+09:00",
+  "updated": "2026-12-09T17:05:03+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -678,14 +678,16 @@
       "image": "ops/queue/images/8bitdo-retro-108-full-size-keyboard-desk-width-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-08T13:07:00+09:00/2026-12-08T13:09:00+09:00",
-      "published": false,
+      "published": true,
       "linkPending": false,
       "programEnabled": true,
       "slot": "20261208-1300-shop",
       "owner": "claude",
       "creatorSessionId": "claude-cli:20261208-1300",
       "productTier": "core",
-      "tierNote": "full-size mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page"
+      "tierNote": "full-size mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page",
+      "publishedAt": "2026-12-09T17:05:03+09:00",
+      "liveUrl": "https://gamebeat.online/picks/8bitdo-retro-108-full-size-keyboard-desk-width-check/"
     },
     {
       "slug": "8bitdo-retro-r8-mouse-xbox-polling-rate-by-mode-check",
