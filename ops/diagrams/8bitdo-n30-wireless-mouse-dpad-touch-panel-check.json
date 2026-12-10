@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "N30 mouse: style first, simple specs",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "1,000 DPI, 2.4G wireless",
+      "110 x 56 x 35mm, 71g",
+      "One AA, 100-120 hours"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "No Bluetooth listed",
+      "USB port for receiver",
+      "Flat, small shape"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-10 · GameBeat diagram"
+  }
+ ]
+}

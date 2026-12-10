@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:05:01+09:00",
+  "updated": "2026-12-10T13:15:55+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -730,6 +730,46 @@
       "creatorSessionId": "claude-cli:20261209-1300",
       "productTier": "core",
       "tierNote": "keyboard; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-retro-c64-keyboard-box-white-windows-android-check",
+      "program": "amazon",
+      "product": "8BitDo Retro Mechanical Keyboard - C64 Edition",
+      "variant": "C64 Edition / Kailh Box White V2 / Bluetooth, 2.4G, wired USB",
+      "asin": "B0CYSQWYZP",
+      "source": "https://www.8bitdo.com/retro-mechanical-keyboard-c64/",
+      "file": "ops/queue/8bitdo-retro-c64-keyboard-box-white-windows-android-check.md",
+      "image": "ops/queue/images/8bitdo-retro-c64-keyboard-box-white-windows-android-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-10T13:15:55+09:00/2026-12-10T13:15:55+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261210-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261210-1300",
+      "productTier": "core",
+      "tierNote": "retro mechanical keyboard; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-n30-wireless-mouse-dpad-touch-panel-check",
+      "program": "amazon",
+      "product": "8BitDo N30 2.4g Wireless Mouse",
+      "variant": "2.4G wireless / NES style",
+      "asin": "B07ZH874DQ",
+      "source": "https://www.8bitdo.com/n30-wireless-mouse/",
+      "file": "ops/queue/8bitdo-n30-wireless-mouse-dpad-touch-panel-check.md",
+      "image": "ops/queue/images/8bitdo-n30-wireless-mouse-dpad-touch-panel-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-10T13:15:55+09:00/2026-12-10T13:15:55+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261210-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261210-1300",
+      "productTier": "buy-now",
+      "tierNote": "low-cost gift-type mouse; Prime/Best Sellers/review volume not confirmed on page"
     }
   ]
 }

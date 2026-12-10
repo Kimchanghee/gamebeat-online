@@ -68,3 +68,5 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | 8bitdo-retro-108-full-size-keyboard-desk-width-check | pick | queued | 8BitDo Retro 108 Keyboard: Will It Fit on Your Desk? | SHOP 2026-12-08 13:00 (owner claude); own diagram; exact native ASIN B0DKXH5WCD; core |
 | 8bitdo-retro-r8-mouse-xbox-polling-rate-by-mode-check | pick | queued | 8BitDo Retro R8 Xbox Mouse: Which Mode Gets Which Rate? | SHOP 2026-12-08 19:20 (owner claude); own diagram; exact native ASIN B0DMVLD2HC; core |
 | 8bitdo-retro-87-clear-blue-linear-switch-check | pick | queued | 8BitDo Retro 87 Clear Blue: How Does This Edition Differ? | SHOP 2026-12-09 13:00 (owner claude); own diagram; exact native ASIN B0H44J2JMM; core |
+| 8bitdo-retro-c64-keyboard-box-white-windows-android-check | pick | queued | 8BitDo C64 Keyboard: What Should You Check Before Buying? | SHOP 2026-12-10 13:00 (owner claude); own diagram; exact native ASIN B0CYSQWYZP; core |
+| 8bitdo-n30-wireless-mouse-dpad-touch-panel-check | pick | queued | 8BitDo N30 Wireless Mouse: Is It a Good Pick for Games? | SHOP 2026-12-10 13:00 (owner claude); own diagram; exact native ASIN B07ZH874DQ; buy-now |
