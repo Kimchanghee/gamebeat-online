@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:05:01+09:00",
+  "updated": "2026-12-10T19:25:58+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -772,6 +772,44 @@
       "creatorSessionId": "claude-cli:20261210-1300",
       "productTier": "buy-now",
       "tierNote": "low-cost gift-type mouse; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-r8-n-edition-mouse-charging-dock-bluetooth-rate-check",
+      "program": "amazon",
+      "product": "8Bitdo R8 Mouse with Charging Dock, PAW 3395 Optical Sensor, N Edition",
+      "variant": "Color: Grey (N Edition) / Bluetooth, 2.4G, wired USB",
+      "asin": "B0F37BTPPH",
+      "source": "https://www.8bitdo.com/retro-r8-mouse-n/",
+      "file": "ops/queue/8bitdo-r8-n-edition-mouse-charging-dock-bluetooth-rate-check.md",
+      "image": "ops/queue/images/8bitdo-r8-n-edition-mouse-charging-dock-bluetooth-rate-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-10T19:23:00+09:00/2026-12-10T19:23:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261210-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261210-1920",
+      "productTier": "buy-now"
+    },
+    {
+      "slug": "elgato-stream-deck-mini-six-keys-fixed-cable-os-check",
+      "program": "amazon",
+      "product": "Elgato Stream Deck Mini, 6 Customizable LCD Macro Keys",
+      "variant": "6 LCD keys / attached USB cable",
+      "asin": "B07DYRS1WH",
+      "source": "https://www.elgato.com/us/en/p/stream-deck-mini",
+      "file": "ops/queue/elgato-stream-deck-mini-six-keys-fixed-cable-os-check.md",
+      "image": "ops/queue/images/elgato-stream-deck-mini-six-keys-fixed-cable-os-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-10T19:24:00+09:00/2026-12-10T19:24:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261210-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261210-1920",
+      "productTier": "core"
     }
   ]
 }

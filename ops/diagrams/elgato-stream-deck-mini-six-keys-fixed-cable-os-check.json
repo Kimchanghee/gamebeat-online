@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "Stream Deck Mini: six keys, one cable",
+   "columns": [
+    {
+     "title": "Listed by Elgato",
+     "accent": true,
+     "items": [
+      "6 LCD keys, fixed stand",
+      "Attached 1.5m USB cable",
+      "84 x 60 x 58mm, 160g"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Windows 11 or macOS 13+",
+      "Cable cannot be swapped",
+      "Which six actions you need"
+     ]
+    }
+   ],
+   "foot": "Elgato page, read 2026-12-10 · GameBeat diagram"
+  }
+ ]
+}

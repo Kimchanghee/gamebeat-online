@@ -70,3 +70,5 @@ Search Console queries with impressions but no dedicated page (after 14 days of 
 | 8bitdo-retro-87-clear-blue-linear-switch-check | pick | queued | 8BitDo Retro 87 Clear Blue: How Does This Edition Differ? | SHOP 2026-12-09 13:00 (owner claude); own diagram; exact native ASIN B0H44J2JMM; core |
 | 8bitdo-retro-c64-keyboard-box-white-windows-android-check | pick | queued | 8BitDo C64 Keyboard: What Should You Check Before Buying? | SHOP 2026-12-10 13:00 (owner claude); own diagram; exact native ASIN B0CYSQWYZP; core |
 | 8bitdo-n30-wireless-mouse-dpad-touch-panel-check | pick | queued | 8BitDo N30 Wireless Mouse: Is It a Good Pick for Games? | SHOP 2026-12-10 13:00 (owner claude); own diagram; exact native ASIN B07ZH874DQ; buy-now |
+| 8bitdo-r8-n-edition-mouse-charging-dock-bluetooth-rate-check | pick | queued | 8BitDo R8 N Edition Mouse: What Does Each Mode Give You? | SHOP 2026-12-10 19:20 (owner claude); own diagram; ASIN B0F37BTPPH; buy-now |
+| elgato-stream-deck-mini-six-keys-fixed-cable-os-check | pick | queued | Elgato Stream Deck Mini: Are Six LCD Keys Enough for You? | SHOP 2026-12-10 19:20 (owner claude); own diagram; ASIN B07DYRS1WH; core |

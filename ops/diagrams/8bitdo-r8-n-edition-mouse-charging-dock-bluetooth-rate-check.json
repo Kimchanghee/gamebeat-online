@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "R8 N Edition: rate depends on the mode",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Wired: up to 8000Hz",
+      "2.4G: up to 4000Hz",
+      "Bluetooth: 125Hz only"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Grey N Edition option",
+      "Desk spot for the dock",
+      "Claw or fingertip grip"
+     ]
+    }
+   ],
+   "foot": "8BitDo page, read 2026-12-10 · GameBeat diagram"
+  }
+ ]
+}
