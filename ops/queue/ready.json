@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:05:03+09:00",
+  "updated": "2026-12-11T19:47:57+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -813,6 +813,25 @@
       "slot": "20261210-1920-shop",
       "owner": "claude",
       "creatorSessionId": "claude-cli:20261210-1920",
+      "productTier": "core"
+    },
+    {
+      "slug": "elgato-wave-neo-ps5-windows11-usb-headphone-jack-check",
+      "program": "amazon",
+      "product": "Elgato Wave Neo USB Condenser Microphone",
+      "variant": "Size: (Pack of 1) / model 10MAI9901",
+      "asin": "B0CVYHHPX6",
+      "source": "https://www.elgato.com/us/en/p/wave-neo",
+      "file": "ops/queue/elgato-wave-neo-ps5-windows11-usb-headphone-jack-check.md",
+      "image": "ops/queue/images/elgato-wave-neo-ps5-windows11-usb-headphone-jack-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-11T19:55:00+09:00/2026-12-11T19:58:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261211-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261211-1920",
       "productTier": "core"
     }
   ]

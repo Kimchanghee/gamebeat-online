@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEBEAT / BUYING CHECK",
+   "title": "Wave Neo: check port, OS and jack",
+   "columns": [
+    {
+     "title": "Listed by Elgato",
+     "accent": true,
+     "items": [
+      "Cardioid USB mic",
+      "3.5mm headphone jack",
+      "1/4, 5/8, 3/8 threads"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "USB-A port free",
+      "Windows 11 or newer",
+      "Not an XLR mic"
+     ]
+    }
+   ],
+   "foot": "Elgato page, read 2026-12-11 · GameBeat diagram"
+  }
+ ]
+}
