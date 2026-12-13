@@ -1,9 +1,9 @@
 ---
 title: Privacy policy
-seoTitle: "Privacy Policy: Analytics, Ads and Cookies on GameBeat"
-description: "What GameBeat collects, how Google Analytics 4 and AdSense use cookies, consent for EEA, UK and Swiss visitors, and how to opt out of personalized ads."
+seoTitle: "Privacy Policy: Analytics, Cookies and Choices on GameBeat"
+description: "What GameBeat collects, how Google Analytics 4 uses cookies, consent in the EEA, UK and Switzerland, and how to opt out of analytics cookies in your browser."
 slug: privacy
-updated: 2026-10-15
+updated: 2026-12-13
 ---
 This policy explains what data GameBeat (gamebeat.online) collects and how third-party services on the site use cookies.
 
@@ -15,13 +15,13 @@ Nothing that identifies you. There are no accounts, comments or forms. If you em
 
 When enabled, we use Google Analytics 4 to count visits and see which pages and links are used (for example, a click on an outbound product link). Analytics may set cookies and processes your IP address in shortened form. Google's practices are described at [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). You can opt out with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
 
-## Google AdSense and third-party cookies
+## Advertising
 
-Advertising is disabled by default pending account and consent-platform verification. If enabled after that verification, pages may show ads served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on those visits. You can opt out of personalised advertising in [Google Ads Settings](https://adssettings.google.com/), and you can opt out of some third-party vendors' cookies at [aboutads.info](https://www.aboutads.info/choices/).
+GameBeat carries no advertising at present. No AdSense or other ad script is loaded, so no advertising cookies are set. If advertising is introduced later, this policy will be updated first to name the purpose, the provider, the cookies used and how to opt out, and ads will only be served where any consent the law requires has been obtained.
 
 ## Consent in the EEA, UK and Switzerland
 
-The code includes regional denied defaults for analytics and advertising storage in the European Economic Area, the United Kingdom and Switzerland. A certified consent platform and its banner have not been verified. Consent Mode is not a consent interface; advertising must stay disabled until the required consent setup is verified.
+The code includes regional denied defaults for analytics storage in the European Economic Area, the United Kingdom and Switzerland. A certified consent platform and its banner have not been verified. Consent Mode is not a consent interface, so analytics storage stays limited to what the law allows until the required consent setup is verified.
 
 ## Product links
 

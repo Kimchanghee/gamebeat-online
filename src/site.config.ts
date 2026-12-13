@@ -18,8 +18,6 @@ export const site = {
   ga4Id: env.PUBLIC_GA4_ID ?? '',
   gscVerification: env.PUBLIC_GSC_VERIFICATION ?? '',
   naverVerification: '',
-  adsenseClient: 'ca-pub-4490818204529253',
-  adsEnabled: env.PUBLIC_ADS_ENABLED === 'true',
   contactEmail: 'contact@gamebeat.online',
   // Amazon Associates (US). Not issued yet: '' => plain amazon.com product links, no tag, no Associates statement.
   amazonTag: '',

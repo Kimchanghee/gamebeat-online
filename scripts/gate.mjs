@@ -48,7 +48,8 @@ for (const file of pages) {
   if (!doc.querySelector('meta[property="og:image"]')) fail(where, 'og:image missing');
   const ogImg = doc.querySelector('meta[property="og:image"]')?.getAttribute('content') ?? '';
   if (ogImg.startsWith(site.url) && !existsSync(join(DIST, ogImg.slice(site.url.length)))) fail(where, `og:image file missing ${ogImg}`);
-  if (!doc.querySelector('meta[name="google-adsense-account"]')) fail(where, 'adsense meta missing');
+  // 2026-12-13: AdSense was removed from the site; no page may carry the account meta, loader or an ad unit.
+  if (doc.querySelector('meta[name="google-adsense-account"]') || /adsbygoogle|pagead2|class="adslot"/.test(html)) fail(where, 'AdSense meta, loader or ad unit present');
   if (!is404 && !sitemapLocs.has(`${site.url}${route}`)) fail(where, 'not in sitemap');
   const main = doc.querySelector('main');
   const visible = (main?.text ?? '').replace(/\s+/g, ' ');
