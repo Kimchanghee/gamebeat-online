@@ -81,6 +81,6 @@ White lighting means you cannot set per-key colors. If colorful effects matter t
 
 Skip it if you want a number pad, a wireless connection, clicky switches, per-key RGB or a hot-swap switch design, because none of those appear in the specifications we read. Skip it too if you want proof of long-term durability beyond the 2-year limited hardware warranty that Logitech lists, since a warranty term is not a test result. And skip it if you need a confirmed console mode.
 
-## What should you check on the listing before ordering?
+## Which switch and rollover details belong on the G413 listing?
 
 Confirm that the title says G413 TKL SE, that the color is Black Aluminum, and that the selected size is TKL. Look at the part number, 920-010442 for the black US English layout, and check that the listing is the keyboard on its own. Bundles that add a mouse or headset are different products from the one this check covers, so make sure the option you select is the keyboard only.

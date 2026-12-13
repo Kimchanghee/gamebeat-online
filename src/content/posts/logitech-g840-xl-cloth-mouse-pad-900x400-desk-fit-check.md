@@ -70,7 +70,7 @@ Choose the G840 XL if you have a deep, wide desk, use a full-size keyboard next 
 
 Skip it if your desk is narrower than about 90 cm, if a monitor stand with a wide foot or a desk shelf occupies part of the area, or if you use a compact keyboard and make only small mouse movements. A smaller cloth pad from the same family will cost you less desk space. For other desk-setup choices, browse our [gaming mice category](/category/mice/).
 
-## What should you check on the listing before ordering?
+## What should the G840 listing show about size and thickness?
 
 Confirm that the listing names the G840 XL in black with 900 x 400 x 3 mm dimensions, not a different size or a bundle with other items. Measure your desk width and depth, mark the pad outline with painter's tape, and place your keyboard inside it. If the keyboard, mouse arc and elbows all fit without crossing the desk edge, the size is right. If any of them hang off, a smaller pad is the safer choice.
 

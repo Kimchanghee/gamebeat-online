@@ -73,6 +73,6 @@ If the tape test leaves only a few spare millimetres, write down the exact figur
 
 Skip it if your clear desk area is shallower than 400 mm, if you want one pad under both keyboard and mouse, or if you prefer a hard surface. Skip it as well if you need lighting, a wrist rest or a thicker cushion, because the maker's specification table lists none of those for this size. You can compare other options in our [mouse category](/category/mice/).
 
-## What should you check on the listing before ordering?
+## Which measurements should the QcK Large listing confirm?
 
 Confirm that the title says SteelSeries QcK Large in black and that the listed size is 450 x 400 mm. The same product family appears in many sizes and printed editions, so it is easy to select a neighbouring option by accident. Look at the size selector one more time before checkout, and check the return terms in case the pad does not fit the space you measured. We have not used this pad, so treat this page as a measuring checklist built from the maker's specifications.

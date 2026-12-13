@@ -1,0 +1,22 @@
+{
+  "version": "2026-12-13",
+  "basis": "창희 님 승인 — 2026-12-13 제휴 고전환 주제 전환계획 §4-8(게이밍 의자·데스크·헤드셋 3% 중심, PC 부품 2.5%·콘솔 1% noindex)",
+  "amazonRates": {
+    "headsets": "3% (Headphones)",
+    "chairs": "3% (Home/Furniture)",
+    "desks": "3% (Home/Furniture)",
+    "capture": "2.5% (PC / PC Components)",
+    "monitors": "2% (Televisions)",
+    "mice": "2.5% (PC)",
+    "keyboards": "2.5% (PC)"
+  },
+  "keep": ["headsets", "chairs", "desks"],
+  "noindexCategories": ["capture", "monitors"],
+  "noindexSlugs": [],
+  "reason": "PC 부품·확장 카드(2.5%)와 텔레비전 계열(2%)은 클릭당 수익이 낮아 색인 자산을 3% 축(헤드셋·의자·데스크)으로 모은다. noindex, follow 로 두어 내부 링크 가치는 남긴다.",
+  "keptByJudgment": {
+    "mice": "아마존 표의 PC 2.5%에 걸릴 수 있지만, 이 사이트의 'loadout' 축(헤드셋·키보드·마우스)을 이루는 주변기기라 색인을 유지한다. 창희 님이 2.5% 일괄 제외를 원하면 이 파일의 noindexCategories에 mice·keyboards를 넣으면 된다.",
+    "keyboards": "위와 같음."
+  },
+  "amazonFloor": "아마존 심사 권고는 사이트당 10편 이상 색인 가능한 글이다. 이 파일로 색인에서 빼는 글 수가 10편을 넘지 않게 유지한다."
+}

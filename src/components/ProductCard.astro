@@ -7,7 +7,11 @@ const fineText = product.provider === 'amazon'
   ? `${isAffiliateMode() ? 'As an Amazon Associate I earn from qualifying purchases.' : 'Plain Amazon link, no affiliate tag.'} Price and stock are shown only on Amazon.`
   : `${disclosureFor(product.provider)} Price and stock are shown only on ${product.landingHost}.`;
 const host = new URL(product.url).hostname;
-const label = product.provider === 'amazon' ? 'View this item on Amazon' : `View on ${product.landingHost}`;
+// 2026-12-13 형식 기준: 한 글의 CTA 3개는 문구가 서로 달라야 한다(상단/중간/끝).
+// 같은 물건·같은 목적지지만 누를 때 기대하는 것이 다르게 읽히도록 나눈다.
+const label = product.provider === 'amazon'
+  ? { rail: 'Check the listing', inline: 'See options on Amazon', end: 'View this item on Amazon' }[variant]
+  : { rail: `Check the listing on ${product.landingHost}`, inline: `See options on ${product.landingHost}`, end: `View this item on ${product.landingHost}` }[variant];
 ---
 {variant === 'end' ? (
   <div class="endcta">

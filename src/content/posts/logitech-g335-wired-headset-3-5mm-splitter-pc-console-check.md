@@ -5,7 +5,7 @@ slug: logitech-g335-wired-headset-3-5mm-splitter-pc-console-check
 question: "Does the Logitech G335 work on both PC and consoles with its single 3.5 mm plug, and when do you need the splitter?"
 answer: "The Logitech G335 uses one 3.5 mm audio jack and works with PC, Xbox, PlayStation, Nintendo Switch and phones that have that jack. Its box includes a Y-splitter for PCs with separate mic and headphone ports. Skip it if you want USB, wireless or app-based tuning."
 published: "2026-12-06T10:05:05+09:00"
-updated: "2026-12-06T10:05:05+09:00"
+updated: "2026-12-13T19:30:00+09:00"
 category: headsets
 primaryKeyword: "Does the Logitech G335 work on both PC and consoles with its single 3.5 mm plug, and when do you need the splitter?"
 product:
@@ -16,10 +16,35 @@ product:
   landingHost: www.amazon.com
   verifiedAt: "2026-12-04T19:28:00+09:00"
   evidence: ops/link-checks/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check.md
+compare:
+  columns:
+    - "Check"
+    - "Logitech G335"
+    - "USB or wireless headset"
+  rows:
+    - ["Connection", "Single 3.5 mm plug; Y-splitter in the box", "USB or 2.4 GHz dongle"]
+    - ["Devices", "PC, Xbox, PlayStation, Switch, phones with a 3.5 mm jack", "Device must accept USB audio"]
+    - ["PC with separate mic and headphone ports", "Needs the included splitter", "Not needed"]
+    - ["Tuning", "No app-based EQ", "Companion software"]
 images:
   - src: /images/picks/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check/cover.png
     alt: "Diagram of the Logitech G335 single 3.5 mm plug going to console controller jacks or a PC splitter, with USB and wireless listed as not included"
     role: cover
+    credit: GameBeat diagram
+    rights: own
+  - src: /images/picks/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check/compat.svg
+    alt: "Where one 3.5 mm plug works — diagram 1 for logitech g335 wired headset 3 5mm splitter pc console check"
+    role: detail
+    credit: GameBeat diagram
+    rights: own
+  - src: /images/picks/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check/flow.svg
+    alt: "One plug, two outcomes — diagram 2 for logitech g335 wired headset 3 5mm splitter pc console check"
+    role: detail
+    credit: GameBeat diagram
+    rights: own
+  - src: /images/picks/logitech-g335-wired-headset-3-5mm-splitter-pc-console-check/check.svg
+    alt: "Before you order — diagram 3 for logitech g335 wired headset 3 5mm splitter pc console check"
+    role: detail
     credit: GameBeat diagram
     rights: own
 sources:
@@ -74,6 +99,11 @@ Comfort depends on head size and glasses, so the stated weight is a starting poi
 
 Skip it if you need a wireless headset, a USB connection, surround sound, or software-based equalizer settings, because none of those appear in Logitech's specifications. Also skip it if your only available port is USB-C on a device with no analog audio adapter. For comparison with other wired options, browse our [headset category](/category/headsets/).
 
-## What should you check on the listing before ordering?
+## What should the G335 listing confirm about the plug and splitter?
 
 Confirm that the title says G335 Wired Gaming Headset in black and that the listing shows the 3.5 mm connection. Look at the port on your controller or PC, decide whether you need the splitter, and keep the box contents in mind. If a listing shows a bundle with a lightbar, mic or mouse, that is a different product from the one this check covers.
+
+## The downside
+On a PC with separate microphone and headphone sockets the single plug only carries both through the included Y-splitter; without that part the microphone is not connected, and there is no USB or wireless version of this model to fall back on.
+
+Method: [how we test](/how-we-test/) · facts checked 2026-12-13.

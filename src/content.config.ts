@@ -62,6 +62,13 @@ const posts = defineCollection({
       .min(1),
     sources: z.array(source).min(1),
     faq: z.array(faq).default([]),
+    // 2026-12-13 형식 기준: 인트로 아래 비교표(2~5열). "Best Overall" 이 첫 행.
+    compare: z
+      .object({
+        columns: z.array(z.string().min(1)).min(2).max(5),
+        rows: z.array(z.array(z.string().min(1)).min(2).max(5)).min(1),
+      })
+      .optional(),
     disclosure: z.string().optional(),
     data_asof: asof.optional(),
   }),

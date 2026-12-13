@@ -71,7 +71,7 @@ Choose the Apex 3 TKL if quiet typing, a smaller desk footprint without a number
 
 Skip it if you enter numbers frequently and depend on a right-side numpad, if you want customizable mechanical switches and per-key RGB lighting, or if you need a detachable USB-C cable for carrying the keyboard between setups. Competitive players looking for minimal actuation travel and magnetic rapid-trigger switches will also outgrow a standard 24-key rollover membrane board.
 
-## What should you verify on the listing before ordering?
+## Which switch and IP32 ratings should the Apex 3 listing confirm?
 
 Confirm that the product title specifies Apex 3 TKL (tenkeyless) rather than the full-size Apex 3, and check that the color is Black with the standard US layout if you expect a horizontal Enter key. Because the USB cable is non-removable, make sure your desk routing accommodates a fixed wired lead before placing an order.
 

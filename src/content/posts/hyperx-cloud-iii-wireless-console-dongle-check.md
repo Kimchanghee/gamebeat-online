@@ -5,7 +5,7 @@ slug: "hyperx-cloud-iii-wireless-console-dongle-check"
 question: "Which consoles and devices is the black HyperX Cloud III Wireless listed to work with?"
 answer: "HyperX lists the black Cloud III Wireless for PC, PS5, PS4 and Nintendo Switch through its 2.4 GHz USB dongle. Xbox is not on that list, and the spec sheet shows no Bluetooth or analog connection. Match the headset to a device on HyperX's list before ordering."
 published: "2026-11-26T10:05:00+09:00"
-updated: "2026-11-26T10:05:00+09:00"
+updated: "2026-12-13T19:30:00+09:00"
 category: "headsets"
 primaryKeyword: "HyperX Cloud III Wireless compatibility"
 product:
@@ -16,12 +16,37 @@ product:
   landingHost: "www.amazon.com"
   verifiedAt: "2026-11-25T19:28:00+09:00"
   evidence: "ops/link-checks/hyperx-cloud-iii-wireless-console-dongle-check.md"
+compare:
+  columns:
+    - "Check"
+    - "Cloud III Wireless"
+    - "Wired 3.5 mm alternative"
+  rows:
+    - ["Connection", "2.4 GHz USB dongle (USB-C, USB-A adapter in the box)", "3.5 mm plug"]
+    - ["Devices HyperX lists", "PC, PS5, PS4, Nintendo Switch", "Any device with a 3.5 mm jack"]
+    - ["Xbox", "Not on the compatibility list", "Depends on the controller jack"]
+    - ["Battery", "Rated up to 120 hours; receiver required", "No battery"]
 images:
   - src: "/images/picks/hyperx-cloud-iii-wireless-console-dongle-check/cover.png"
     alt: "Two-column diagram separating devices HyperX lists for the Cloud III Wireless dongle from connections to confirm"
     role: "cover"
     credit: "GameBeat diagram"
     rights: "own"
+  - src: /images/picks/hyperx-cloud-iii-wireless-console-dongle-check/compat.svg
+    alt: "Devices HyperX lists for the dongle — diagram 1 for hyperx cloud iii wireless console dongle check"
+    role: detail
+    credit: GameBeat diagram
+    rights: own
+  - src: /images/picks/hyperx-cloud-iii-wireless-console-dongle-check/flow.svg
+    alt: "From box to sound: what has to line up — diagram 2 for hyperx cloud iii wireless console dongle check"
+    role: detail
+    credit: GameBeat diagram
+    rights: own
+  - src: /images/picks/hyperx-cloud-iii-wireless-console-dongle-check/check.svg
+    alt: "Before you order — diagram 3 for hyperx cloud iii wireless console dongle check"
+    role: detail
+    credit: GameBeat diagram
+    rights: own
 sources:
   - title: "HyperX Cloud III Wireless product page and technical specs"
     url: "https://row.hyperx.com/products/hyperx-cloud-iii-wireless-gaming-headset"
@@ -69,3 +94,8 @@ For a broader view of how headset connections work across devices, see the [head
 Skip it if Xbox is your main console, if you need Bluetooth or a plain 3.5 mm cable, or if you want to share one headset between several devices without moving a receiver. Also skip it if you cannot confirm that your device accepts a USB audio dongle from the HyperX list.
 
 It is a reasonable candidate if you play on one of the listed platforms, want a wireless headset with a long rated battery life, and are comfortable plugging in a dongle each time you switch devices. Write down the device you will use, the port it offers, and whether you need the USB-A adapter before you order. The goal is to match the headset to a known connection, not to buy first and discover an unsupported platform later.
+
+## The downside
+There is no Bluetooth or 3.5 mm fallback: if the receiver is lost or the device has no free USB port, the headset has no second path. HyperX lists PC, PS5, PS4 and Switch and leaves Xbox out, so one unit cannot cover every device in a mixed house.
+
+Method: [how we test](/how-we-test/) · facts checked 2026-12-13.

@@ -71,7 +71,7 @@ Choose the wired Logitech G502 HERO if you are a right-handed palm or relaxed-cl
 
 Skip it if you are left-handed—the fixed thumb rest and left-side button cluster are strictly right-handed—or if you want an ultralight wireless mouse for rapid competitive FPS flicks. Buyers who already know they prefer cordless desk setups should look at wireless models instead of settling for a tethered cable.
 
-## What should you check on the listing before ordering?
+## What should the G502 HERO listing confirm before you order?
 
 Confirm that the product listing specifies the wired **Logitech G502 HERO** (HERO 25K sensor) rather than the wireless G502 Lightspeed or the newer optical-switch G502 X, which have different switch types, weights, and accessories. Make sure your desk has an open USB-A port or hub within comfortable cable reach so the cord does not tug during wide sweeps.
 

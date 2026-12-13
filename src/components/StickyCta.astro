@@ -1,0 +1,27 @@
+---
+// 2026-12-13 형식 기준: 모바일 sticky 하단 CTA 바 1개, 닫기 가능, 본문을 가리지 않는다.
+// 한 페이지에 정확히 1개만 둔다(중복 렌더는 gate 가 잡는다).
+import { productHref, productRel } from '../site.config.ts';
+interface Props { product: { name: string; provider: string; url: string; landingHost: string } }
+const { product } = Astro.props;
+const href = productHref(product.url, product.provider);
+const host = new URL(product.url).hostname;
+const label = product.provider === 'amazon' ? 'Check price on Amazon' : `Check price on ${product.landingHost}`;
+---
+<div class="sticky-cta" data-sticky-cta id="sticky-cta" hidden>
+  <div class="sticky-cta__in">
+    <p class="sticky-cta__name">{product.name}</p>
+    <a class="sticky-cta__btn" href={href} rel={productRel()} data-outbound={host} data-cta="sticky">{label}</a>
+    <button type="button" class="sticky-cta__close" data-close aria-label="Close">×</button>
+  </div>
+</div>
+<script>
+  const bar = document.getElementById('sticky-cta');
+  if (bar) {
+    try { bar.hidden = sessionStorage.getItem('gbSticky') === '0'; } catch { bar.hidden = false; }
+    bar.querySelector('[data-close]')?.addEventListener('click', () => {
+      bar.hidden = true;
+      try { sessionStorage.setItem('gbSticky', '0'); } catch {}
+    });
+  }
+</script>

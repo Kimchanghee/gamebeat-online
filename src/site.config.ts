@@ -36,42 +36,42 @@ export const site = {
     "name": "Headsets",
     "code": "AUD",
     "seoTitle": "Headsets Buying Guide: Compatibility and Setup | GameBeat",
-    "blurb": "Choose headsets with a view of compatibility, practical fit and everyday compromises. Read sourced buying criteria before deciding what belongs in your setup."
+    "blurb": "Pick a headset by the connection your device offers, then weigh the microphone, comfort and the platforms the maker names. Console support is never assumed."
   },
   {
     "slug": "mice",
     "name": "Mice",
     "code": "PTR",
     "seoTitle": "Mice Buying Guide: Compatibility and Setup | GameBeat",
-    "blurb": "Choose mice with a view of compatibility, practical fit and everyday compromises. Read sourced buying criteria before deciding what belongs in your setup."
+    "blurb": "Choose a mouse by grip, weight and the settings that survive without software. The shape and the cable or receiver matter more than any sensor figure."
   },
   {
     "slug": "keyboards",
     "name": "Keyboards",
     "code": "KEY",
     "seoTitle": "Keyboards Buying Guide: Compatibility and Setup | GameBeat",
-    "blurb": "Choose keyboards with a view of compatibility, practical fit and everyday compromises. Read sourced buying criteria before deciding what belongs in your setup."
+    "blurb": "Compare keyboards by switch type, layout and the rollover a game needs. Check the model code, the local layout and which keys can be remapped first, too."
   },
   {
     "slug": "monitors",
     "name": "Monitors",
     "code": "DSP",
     "seoTitle": "Monitors Buying Guide: Compatibility and Setup | GameBeat",
-    "blurb": "Choose monitors with a view of compatibility, practical fit and everyday compromises. Read sourced buying criteria before deciding what belongs in your setup."
+    "blurb": "Read monitors in size, panel and the port each feature needs. Resolution and refresh claims only hold over the cable the maker lists, so match ports first."
   },
   {
     "slug": "chairs",
     "name": "Chairs",
     "code": "ERG",
     "seoTitle": "Chairs Buying Guide: Compatibility and Setup | GameBeat",
-    "blurb": "Choose chairs with a view of compatibility, practical fit and everyday compromises. Read sourced buying criteria before deciding what belongs in your setup."
+    "blurb": "Judge a chair by seat height range, armrest adjustment and the floor space it needs. Material and recline come second to a frame that fits your body and desk."
   },
   {
     "slug": "capture",
     "name": "Capture",
     "code": "REC",
     "seoTitle": "Capture Buying Guide: Compatibility and Setup | GameBeat",
-    "blurb": "Choose capture with a view of compatibility, practical fit and everyday compromises. Read sourced buying criteria before deciding what belongs in your setup."
+    "blurb": "Capture devices live or die by the port and software they require. Check the bus, the passthrough path and which console or PC each mode covers before buying."
   }
 ],
 };

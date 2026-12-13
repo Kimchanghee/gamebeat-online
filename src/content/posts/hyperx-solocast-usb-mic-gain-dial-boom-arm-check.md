@@ -71,7 +71,7 @@ Choose the HyperX SoloCast if you want a compact, straightforward USB condenser 
 
 Skip it if you want zero-latency direct headphone monitoring from the microphone itself, an onboard gain knob for quick mid-stream adjustments, or an integrated shock mount and pop filter straight out of the box. If you play on Xbox consoles, note that official platform support lists PC, Mac, PS4, and PS5 rather than Xbox USB audio.
 
-## What should you verify on the listing before ordering?
+## What should the SoloCast listing say about gain and mounting?
 
 Confirm that the listing specifies the **Black HyperX SoloCast (4P5P8AA)** with the included adjustable desk stand and 2-meter USB-C to USB-A cable. If your laptop or desktop only has USB-C ports free, plan on a USB-C to USB-C data cable or a simple USB-A adapter.
 

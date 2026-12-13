@@ -72,6 +72,19 @@ export function checkPostSource(fm, body, ctx) {
   if (p.provider === 'amazon' && PRICE.test(all)) e.push('Amazon posts must not show prices/availability');
   if (/\b(?:cheapest|lowest price|best price|on sale|discount(?:ed)?)\b/i.test(mdLinks.length ? body.match(/\[([^\]]+)\]\(https?:/g)?.join(' ') ?? '' : '')) e.push('link text must not imply price');
   if (!(fm.sources ?? []).length) e.push('sources required');
+  // 2026-12-13 형식 기준: 이 날짜 이후 갱신한 글부터 12항목 구조를 요구한다(옛 글은 갱신 슬롯에서 고친다).
+  const fmtSince = ctx.formatSince ?? '2026-12-14';
+  const fmtRequired = String(fm.updated ?? '').slice(0, 10) >= fmtSince;
+  if (fmtRequired) {
+    const c = fm.compare;
+    if (!c || !Array.isArray(c.columns) || c.columns.length < 2 || c.columns.length > 5) e.push('format: compare table (2-5 columns) required');
+    else if (!Array.isArray(c.rows) || !c.rows.length || c.rows.some((r) => !Array.isArray(r) || r.length !== c.columns.length)) e.push('format: compare rows must match the column count');
+    const imgs2 = fm.images ?? [];
+    if (imgs2.length < 4) e.push(`format: ${imgs2.length} images (need at least 4)`);
+    if (!/^##\s+The downside/im.test(body)) e.push('format: a "## The downside" section is required');
+    if (!/^##\s+Who should skip/im.test(body)) e.push('format: a "## Who should skip" section is required');
+    if (!/\/how-we-test\//.test(body)) e.push('format: /how-we-test link is required in the body');
+  }
   // duplicates (last 30 days in publish log + other live posts)
   const now = ctx.now ?? Date.now();
   for (const r of ctx.log ?? []) {

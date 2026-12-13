@@ -5,8 +5,12 @@ import Crumbs from '../../components/Crumbs.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import Sources from '../../components/Sources.astro';
 import Faq from '../../components/Faq.astro';
+import { productHref, productRel } from '../../site.config.ts';
+import CompareTable from '../../components/CompareTable.astro';
+import StickyCta from '../../components/StickyCta.astro';
 import { site, disclosureFor } from '../../site.config.ts';
 import { graph, organization, breadcrumb, article, product, faqPage } from '../../lib/ld.ts';
+import { isNoindex } from '../../lib/tiers.mjs';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts');
@@ -23,8 +27,10 @@ const nodes: object[] = [organization(), breadcrumb(crumbs), article({ headline:
 const prodLd = product({ name: d.product?.name, optionDetail: d.product?.optionDetail, path, image: cover.src });
 if (prodLd) nodes.push(prodLd);
 if (d.faq.length) nodes.push(faqPage(d.faq));
+const noindex = isNoindex(d);
+const extraImages = d.images.filter((i) => i.src !== cover.src);
 ---
-<Base title={d.seoTitle ?? d.title} description={d.description} path={path} ld={graph(...nodes)} ogImage={`/og/picks/${d.slug}.png`} ogType="article">
+<Base title={d.seoTitle ?? d.title} description={d.description} path={path} ld={graph(...nodes)} ogImage={`/og/picks/${d.slug}.png`} ogType="article" noindex={noindex}>
   <div class="wrap">
     <Crumbs items={crumbs} />
     <div class="article">
@@ -36,14 +42,25 @@ if (d.faq.length) nodes.push(faqPage(d.faq));
         <div class="byline">Published <time datetime={d.published}>{d.published.slice(0, 10)}</time> · updated {d.updated.slice(0, 10)} · link checked {d.product.verifiedAt.slice(0, 10)}</div>
         <ProductCard product={d.product} variant="inline" />
         <figure class="pick-figure"><img src={cover.src} alt={cover.alt} width="1080" height="1350" loading="eager" fetchpriority="high" decoding="async" /><figcaption class="byline">{cover.credit}</figcaption></figure>
+        <CompareTable compare={d.compare} caption="Facts as published by the maker and the listing; bands are shown as budget / mid / premium, never as prices." />
         <Content />
+        <p class="midcta"><a class="btn-checkout" href={productHref(d.product.url, d.product.provider)} rel={productRel()} data-outbound={new URL(d.product.url).hostname} data-cta="mid">{d.product.provider === 'amazon' ? 'Compare current options on Amazon' : `Compare current options on ${d.product.landingHost}`}</a></p>
+        {extraImages.length > 0 && (
+          <section class="diagram-list" aria-label="Diagrams">
+            {extraImages.map((img) => (
+              <figure><img src={img.src} alt={img.alt} loading="lazy" decoding="async" /><figcaption>{img.credit}</figcaption></figure>
+            ))}
+          </section>
+        )}
         <ProductCard product={d.product} variant="end" />
         <Faq faq={d.faq} />
         <Sources sources={d.sources} asOf={d.data_asof} />
+        <p class="byline">Method: <a href="/how-we-test/">how we test</a> · link checked {d.product.verifiedAt.slice(0, 10)}</p>
       </article>
       <aside class="article__rail" aria-label="Product">
         <ProductCard product={d.product} variant="rail" />
       </aside>
     </div>
   </div>
+  <StickyCta product={d.product} />
 </Base>

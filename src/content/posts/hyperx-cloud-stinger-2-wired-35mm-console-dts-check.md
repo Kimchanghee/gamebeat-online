@@ -71,7 +71,7 @@ Choose the wired Cloud Stinger 2 if you want a simple, battery-free headset that
 
 Skip it if you want a detachable microphone for wearing the headphones outside, a replaceable braided cable, or an aluminum headband designed to withstand frequent travel in a tight backpack. Players who need hardware sidetone, simultaneous Bluetooth audio, or console-level wireless chat-mix dials should look at USB or wireless models instead of an analog 3.5mm headset.
 
-## What should you verify on the listing before ordering?
+## Which console details should the Stinger 2 listing confirm?
 
 Confirm that the product title reads **HyperX Cloud Stinger 2** wired (not the Cloud Stinger 2 Core or Cloud Stinger 2 Wireless, which differ in ear cushion material, drivers, or wireless dongle hardware). Check whether your PC uses a single combo 3.5mm jack or separate audio and mic ports so you know whether you need the included 15cm splitter cable.
 

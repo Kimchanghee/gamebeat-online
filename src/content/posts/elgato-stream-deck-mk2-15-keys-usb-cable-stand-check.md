@@ -71,7 +71,7 @@ Choose the Stream Deck MK.2 if you regularly juggle live scenes, audio mutes, so
 
 Skip it if you specifically want physical rotary knobs for smoothly fading individual audio tracks—that job belongs to the dial-equipped Stream Deck+. Skip it as well if you need an adjustable-angle stand out of the box, if you rarely use more than six shortcuts, or if you work on a locked-down corporate computer that blocks installing background utility software.
 
-## What should you verify on the listing before ordering?
+## What should the Stream Deck MK.2 listing say about the cable?
 
 Verify that the listing specifically says **Stream Deck MK.2** (model 10GBA9901, 15 keys) in Black rather than the 6-key Mini, 8-key Neo, or 32-key XL. Check the cable end you need on your computer: the included lead connects via USB-C at the controller and USB-A at the host computer, so MacBook or USB-C-only desktop owners may need a USB-C-to-USB-C data cable or adapter.
 

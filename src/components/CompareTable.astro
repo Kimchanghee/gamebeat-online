@@ -1,0 +1,21 @@
+---
+// 2026-12-13 형식 기준: 비교표는 인트로 바로 아래, 5열 이하, 최고 추천(Best Overall)이 첫 행.
+// 데이터는 글 frontmatter 의 compare: { columns: [..2~5], rows: [[..],..] } 에서 온다.
+interface Props { compare?: { columns: string[]; rows: string[][] }; caption?: string }
+const { compare, caption } = Astro.props;
+const cols = (compare?.columns ?? []).slice(0, 5);
+const rows = (compare?.rows ?? []).filter((r) => Array.isArray(r) && r.length === cols.length);
+---
+{cols.length >= 2 && rows.length >= 1 && (
+  <div class="cmp-wrap">
+    <table class="cmp-table" data-compare>
+      <thead><tr>{cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+      <tbody>
+        {rows.map((row) => (
+          <tr>{row.map((cell, i) => i === 0 ? <th scope="row" set:html={cell} /> : <td set:html={cell} />)}</tr>
+        ))}
+      </tbody>
+    </table>
+    {caption && <p class="byline">{caption}</p>}
+  </div>
+)}

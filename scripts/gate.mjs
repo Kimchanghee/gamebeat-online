@@ -8,6 +8,7 @@ import { parse } from 'node-html-parser';
 import { site, productHref, isAffiliateMode, AMAZON_STATEMENT, amazonTag, programActive, providerForHost, PROGRAMS } from '../src/site.config.ts';
 import { checkAffiliates } from './affiliate-check.mjs';
 import { checkPostSource, splitMd, readLog, PLACEHOLDER, words } from './gate-lib.mjs';
+import { isNoindex } from '../src/lib/tiers.mjs';
 
 const ROOT = process.cwd();
 const DIST = join(ROOT, 'dist');
@@ -23,6 +24,9 @@ function walk(dir, out = []) {
 const sitemapXml = readdirSync(DIST).filter((f) => /^sitemap-\d+\.xml$/.test(f)).map((f) => readFileSync(join(DIST, f), 'utf8')).join('');
 const sitemapLocs = new Set([...sitemapXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]));
 if (!sitemapLocs.size) fail('sitemap', 'no sitemap locs found');
+// 2026-12-13: noindex 축(PC 부품·콘솔)은 메타에 noindex, follow 가 있고 사이트맵에는 없다.
+const postSrc = existsSync(join(ROOT, 'src/content/posts')) ? readdirSync(join(ROOT, 'src/content/posts')).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => ({ f, ...splitMd(readFileSync(join(ROOT, 'src/content/posts', f), 'utf8')) })) : [];
+const noindexRoutes = new Set(postSrc.filter((p) => isNoindex({ category: p.fm.category, slug: p.fm.slug })).map((p) => `/picks/${p.fm.slug}/`));
 for (const f of ['robots.txt', 'ads.txt', 'llms.txt', 'llms-full.txt', 'rss.xml', 'sitemap-index.xml', `${site.indexNowKey}.txt`]) if (!existsSync(join(DIST, f))) fail('site', `missing /${f}`);
 // ads.txt 는 설정(monetization.json 의 adsenseClient)에서 생성된다. 광고가 꺼져 있으면 비어 있어야 한다.
 if (existsSync(join(DIST, 'ads.txt'))) {
@@ -49,7 +53,13 @@ for (const file of pages) {
   if ([...desc].length < 150 || [...desc].length > 160) fail(where, `description length ${[...desc].length} (150-160)`);
   const canon = doc.querySelector('link[rel="canonical"]')?.getAttribute('href');
   if (canon !== `${site.url}${route}`) fail(where, `canonical ${canon} != ${site.url}${route}`);
-  if (/noindex/i.test(doc.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '')) fail(where, 'noindex present');
+  if (!is404 && noindexRoutes.has(route)) {
+    if (!/noindex/i.test(doc.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '')) fail(where, 'noindex route must carry noindex, follow');
+    if (sitemapLocs.has(`${site.url}${route}`)) fail(where, 'noindex route must be absent from sitemap');
+  } else {
+    if (/noindex/i.test(doc.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '')) fail(where, 'noindex present');
+    if (!is404 && !sitemapLocs.has(`${site.url}${route}`)) fail(where, 'not in sitemap');
+  }
   if (!doc.querySelector('meta[property="og:image"]')) fail(where, 'og:image missing');
   const ogImg = doc.querySelector('meta[property="og:image"]')?.getAttribute('content') ?? '';
   if (ogImg.startsWith(site.url) && !existsSync(join(DIST, ogImg.slice(site.url.length)))) fail(where, `og:image file missing ${ogImg}`);
@@ -61,7 +71,6 @@ for (const file of pages) {
     if (!doc.querySelector(`meta[name="google-adsense-account"][content="${site.adsenseClient}"]`)) fail(where, 'adsenseClient set but account meta missing');
     if (!html.includes(`pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`)) fail(where, 'adsenseClient set but pagead2 loader missing');
   }
-  if (!is404 && !sitemapLocs.has(`${site.url}${route}`)) fail(where, 'not in sitemap');
   const main = doc.querySelector('main');
   const visible = (main?.text ?? '').replace(/\s+/g, ' ');
   for (const p of PLACEHOLDER) if (p.test(visible)) fail(where, `placeholder text ${p}`);
@@ -127,6 +136,23 @@ for (const file of pages) {
       const src = img.getAttribute('src') ?? '';
       if (!img.getAttribute('alt')) fail(where, `img without alt ${src}`);
       if (src.startsWith('/') && !existsSync(join(DIST, src))) fail(where, `img file missing ${src}`);
+    }
+    // 2026-12-13 형식 기준(렌더된 페이지): 서로 다른 문구의 CTA 3개, 닫기 가능 sticky 1개, /how-we-test, 비교표 5열 이하
+    const ctaLinks = art ? art.querySelectorAll('a[data-cta]') : [];
+    if (ctaLinks.length !== 3) fail(where, `expected 3 CTA links, found ${ctaLinks.length}`);
+    else {
+      const texts = ctaLinks.map((a) => (a.text ?? '').trim().toLowerCase());
+      if (new Set(texts).size !== 3) fail(where, `CTA texts are not distinct: ${texts.join(' | ')}`);
+    }
+    const sticky = doc.querySelectorAll('[data-sticky-cta]');
+    if (sticky.length !== 1) fail(where, `expected one sticky CTA bar, found ${sticky.length}`);
+    else if (!sticky[0].querySelector('[data-close]')) fail(where, 'sticky CTA bar has no close control');
+    if (!(main.querySelector('a[href="/how-we-test/"]'))) fail(where, '/how-we-test link missing');
+    const cmp = main.querySelector('table[data-compare]');
+    if (cmp) {
+      const head = cmp.querySelector('thead tr');
+      const cols = head ? head.querySelectorAll('th,td').length : 0;
+      if (cols > 5) fail(where, `comparison table has ${cols} columns (max 5)`);
     }
   }
 }

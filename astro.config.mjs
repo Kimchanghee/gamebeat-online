@@ -3,6 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { parse } from 'yaml';
 import { site, productHref, productRel, providerForHost, programActive } from './src/site.config.ts';
+import { isNoindex } from './src/lib/tiers.mjs';
 
 // lastmod map from real content dates (frontmatter `updated`), never build time.
 function contentDates() {
@@ -20,6 +21,19 @@ function contentDates() {
 }
 const dates = contentDates();
 const latest = [...dates.values(), site.siteUpdated].sort().at(-1);
+
+// 2026-12-13: noindex 글(PC 부품·콘솔 축)은 사이트맵에서 뺀다. 페이지 메타와 같은 판단(src/lib/tiers.mjs)을 쓴다.
+function noindexPaths() {
+  const out = new Set();
+  if (!existsSync('src/content/posts')) return out;
+  for (const f of readdirSync('src/content/posts')) {
+    if (!f.endsWith('.md') || f.startsWith('_')) continue;
+    const fm = parse(readFileSync(`src/content/posts/${f}`, 'utf8').split(/^---\s*$/m)[1] ?? '');
+    if (isNoindex({ category: fm.category, slug: fm.slug })) out.add(`/picks/${fm.slug}/`);
+  }
+  return out;
+}
+const excluded = noindexPaths();
 
 // Rewrites Amazon product links in markdown bodies so in-text href == card href == CTA href.
 function rehypeProductLinks() {
@@ -51,7 +65,14 @@ export default defineConfig({
   markdown: { rehypePlugins: [rehypeProductLinks] },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => {
+        if (page.includes('/404')) return false;
+        try {
+          const p = new URL(page).pathname;
+          if (excluded.has(p)) return false;
+        } catch {}
+        return true;
+      },
       serialize(item) {
         item.lastmod = dates.get(item.url) ?? (item.url.match(/\/(guides|picks|category)\/$|\.online\/$/) ? latest : site.siteUpdated);
         return item;

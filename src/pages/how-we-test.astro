@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { site } from '../site.config.ts';
+import { graph, organization, breadcrumb } from '../lib/ld.ts';
+
+const path = '/how-we-test/';
+const title = 'How we test gear at GameBeat: sources, limits, dates';
+const description = 'Each GameBeat guide lists the maker pages we opened, the date we checked them and what we could not verify. This page explains the method and its limits.';
+const crumbs = [{ name: 'Home', path: '/' }, { name: 'How we test', path }];
+const nodes = [organization(), breadcrumb(crumbs)];
+const basis = '2026-12-13';
+---
+<Base title={title} description={description} path={path} ld={graph(...nodes)} ogImage="/og/home.png" ogType="website">
+  <div class="wrap">
+    <Crumbs items={crumbs} />
+    <div class="article">
+      <article class="sheet prose">
+        <p class="kicker">Method</p>
+        <h1>How we test</h1>
+        <p class="answer"><strong>Short answer:</strong> we do not buy or use the products. We read the maker's own specification page, the compatibility statement and the listing for the exact variant, then write down what those pages do and do not say.</p>
+        <div class="byline">Method version {basis} · applies to every guide and pick on {site.domain}</div>
+
+        <h2>What we check</h2>
+        <ul>
+          <li><strong>Specifications</strong> — dimensions, materials, weight, connections and what is in the box, taken from the maker's product page.</li>
+          <li><strong>Compatibility statements</strong> — which devices, operating systems or ports the maker names, and which it leaves out. A missing name is not treated as support.</li>
+          <li><strong>The exact variant</strong> — colour, model code and option, so a guide never describes a different version of the same product.</li>
+          <li><strong>Listing facts</strong> — the variant name as the retailer lists it, and whether the product page is reachable on the day we check.</li>
+        </ul>
+
+        <h2>What we do not check</h2>
+        <ul>
+          <li>We do not buy, unbox or use the products, and we do not measure sound, latency, comfort or durability ourselves.</li>
+          <li>We do not print prices, stock levels or star ratings as facts: they change by the hour and the product page is the only current source.</li>
+          <li>We do not treat a retailer title, a review quote or a sponsored placement as a specification.</li>
+          <li>We do not test health outcomes or give medical advice.</li>
+        </ul>
+
+        <h2>How a guide is put together</h2>
+        <ol>
+          <li>Pick one buying question a person actually types before ordering.</li>
+          <li>Open the maker's page and the listing for that exact variant, and record the date.</li>
+          <li>Write the direct answer first, then the checks that decide the purchase, then who should skip it.</li>
+          <li>Link only to the product page and to our own guides; sources are named in the receipt at the end.</li>
+          <li>Re-check the page when we update the guide and move the date forward.</li>
+        </ol>
+
+        <h2>Dates and corrections</h2>
+        <p>Each guide shows when it was published, when it was last updated and when the product link was last checked. If something on this site is wrong or out of date, write to <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a> and we will check the source again and correct the guide.</p>
+
+        <h2>Affiliate links</h2>
+        <p>Some product links are affiliate links. If one is, the disclosure at the top of the guide and the card next to the link say so, and the link carries a sponsored relationship. A link never changes a verdict: when the specs do not support a product for a situation, the guide says to skip it.</p>
+
+        <h2>Read more</h2>
+        <ul>
+          <li><a href="/methodology/">Editorial methodology</a> — how categories, receipts and source lists are built.</li>
+          <li><a href="/affiliate-disclosure/">Affiliate disclosure</a> — the programs we use and what we earn.</li>
+          <li><a href="/guides/">Buying guides</a> — the evergreen criteria behind each category.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</Base>

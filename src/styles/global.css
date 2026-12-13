@@ -215,3 +215,23 @@ h3 { font-size: var(--step-1); font-weight: 700; margin: 1.5rem 0 .4rem; }
 /* portrait diagrams: capped on desktop, full-bleed on phones so diagram text stays >=12px at 390px */
 .pick-figure img{max-width:540px;width:100%;margin:0 auto}
 @media (max-width:600px){.pick-figure{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}.pick-figure img{max-width:100vw;width:100vw}.pick-figure figcaption{padding:0 1rem}}
+
+/* 2026-12-13 형식 기준: 모바일 sticky CTA 1개(닫기 가능) + 비교표(5열 이하) + 도해 목록 */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;background:var(--paper);border-top:1px solid var(--ink);box-shadow:0 -6px 18px rgba(24,43,41,.08)}
+.sticky-cta[hidden]{display:none!important}
+.sticky-cta__in{display:flex;align-items:center;gap:.6rem;max-width:1320px;margin:0 auto;padding:.55rem .8rem calc(.55rem + env(safe-area-inset-bottom))}
+.sticky-cta__name{flex:1;margin:0;font-size:.82rem;line-height:1.25;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.sticky-cta__btn{flex:0 0 auto;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 1rem;background:var(--stamp);color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;border-radius:4px}
+.sticky-cta__close{width:44px;height:44px;border:1px solid var(--rule);background:transparent;color:inherit;font-size:1.25rem;line-height:1;border-radius:4px;cursor:pointer}
+@media (max-width:860px){.sticky-cta:not([hidden]){display:block}body{padding-bottom:72px}}
+.cmp-table{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 1.4rem}
+.cmp-table th,.cmp-table td{border:1px solid var(--rule);padding:.5rem .55rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.cmp-table thead th{background:var(--manila);font-weight:650}
+.cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.diagram-list{display:grid;gap:1rem;margin:1.5rem 0}
+.diagram-list figure{margin:0}
+.diagram-list img{border:1px solid var(--rule);background:var(--paper)}
+.diagram-list figcaption{font-size:.78rem;color:var(--ink-2);padding:.35rem 0 0}
+
+.midcta{margin:1.2rem 0 1.6rem}
+.midcta .btn-checkout{display:inline-flex;align-items:center;min-height:44px}
